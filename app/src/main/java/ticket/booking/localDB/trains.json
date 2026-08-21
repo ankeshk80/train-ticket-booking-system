@@ -1,0 +1,138 @@
+[
+    {
+        "train_id": "bacs",
+        "train_no": "12345",
+        "seats": [
+            [0, 0, 0, 0, 0, 0],
+            [0, 0, 1, 0, 0, 0],
+            [0, 0, 0, 0, 1, 0],
+            [0, 0, 0, 0, 0, 0]
+        ],
+        "station_times": {
+            "bangalore": "06:15:00",
+            "jaipur": "18:40:00",
+            "delhi": "23:10:00"
+        },
+        "stations": [
+            "bangalore",
+            "jaipur",
+            "delhi"
+        ]
+    },
+    {
+        "train_id": "south-delhi-express",
+        "train_no": "12621",
+        "seats": [
+            [0, 0, 0, 0, 0, 0],
+            [0, 1, 0, 0, 0, 0],
+            [0, 0, 0, 1, 0, 0],
+            [0, 0, 0, 0, 0, 0]
+        ],
+        "station_times": {
+            "chennai": "05:45:00",
+            "bangalore": "11:20:00",
+            "hyderabad": "17:30:00",
+            "delhi": "06:10:00"
+        },
+        "stations": [
+            "chennai",
+            "bangalore",
+            "hyderabad",
+            "delhi"
+        ]
+    },
+    {
+        "train_id": "western-link",
+        "train_no": "22914",
+        "seats": [
+            [0, 0, 0, 0, 0, 0],
+            [1, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 1],
+            [0, 0, 0, 0, 0, 0]
+        ],
+        "station_times": {
+            "mumbai": "07:00:00",
+            "surat": "10:15:00",
+            "ahmedabad": "13:40:00",
+            "jaipur": "22:05:00",
+            "delhi": "04:30:00"
+        },
+        "stations": [
+            "mumbai",
+            "surat",
+            "ahmedabad",
+            "jaipur",
+            "delhi"
+        ]
+    },
+    {
+        "train_id": "central-connector",
+        "train_no": "12779",
+        "seats": [
+            [0, 0, 0, 0, 1, 0],
+            [0, 0, 0, 0, 0, 0],
+            [0, 1, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0]
+        ],
+        "station_times": {
+            "bangalore": "08:10:00",
+            "hyderabad": "15:25:00",
+            "nagpur": "22:30:00",
+            "bhopal": "04:45:00",
+            "delhi": "11:05:00"
+        },
+        "stations": [
+            "bangalore",
+            "hyderabad",
+            "nagpur",
+            "bhopal",
+            "delhi"
+        ]
+    },
+    {
+        "train_id": "eastern-corridor",
+        "train_no": "12301",
+        "seats": [
+            [0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 1, 0, 0],
+            [0, 0, 0, 0, 0, 0],
+            [1, 0, 0, 0, 0, 0]
+        ],
+        "station_times": {
+            "kolkata": "06:30:00",
+            "patna": "12:40:00",
+            "varanasi": "16:15:00",
+            "kanpur": "21:20:00",
+            "delhi": "04:50:00"
+        },
+        "stations": [
+            "kolkata",
+            "patna",
+            "varanasi",
+            "kanpur",
+            "delhi"
+        ]
+    },
+    {
+        "train_id": "coastal-rider",
+        "train_no": "16346",
+        "seats": [
+            [0, 0, 1, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 1, 0],
+            [0, 0, 0, 0, 0, 0]
+        ],
+        "station_times": {
+            "kochi": "05:20:00",
+            "mangalore": "10:35:00",
+            "goa": "16:10:00",
+            "mumbai": "23:55:00"
+        },
+        "stations": [
+            "kochi",
+            "mangalore",
+            "goa",
+            "mumbai"
+        ]
+    }
+]
